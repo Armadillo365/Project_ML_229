@@ -1,0 +1,54 @@
+{
+  "comparison": [
+    {
+      "Model": "BERT",
+      "Accuracy": 0.9045,
+      "Precision": 0.7079,
+      "Recall": 0.674,
+      "Macro F1-Score": 0.6832
+    },
+    {
+      "Model": "RoBERTa",
+      "Accuracy": 0.8915,
+      "Precision": 0.6906,
+      "Recall": 0.7272,
+      "Macro F1-Score": 0.7019
+    }
+  ],
+  "confusion_matrices": {
+    "BERT": [
+      [
+        390,
+        5,
+        29
+      ],
+      [
+        27,
+        7,
+        10
+      ],
+      [
+        28,
+        11,
+        645
+      ]
+    ],
+    "RoBERTa": [
+      [
+        379,
+        32,
+        13
+      ],
+      [
+        24,
+        16,
+        4
+      ],
+      [
+        24,
+        28,
+        632
+      ]
+    ]
+  }
+}
